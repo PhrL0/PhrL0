@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="124" viewBox="0 0 600 124" role="img" aria-labelledby="t">
+  <title id="t">Caixa de diálogo de jogo: da-da-da-DAAA! Você obteve a Insígnia da Nuvem! AWS Certified Cloud Practitioner, CLF-C02</title>
+  <style>
+    .next{animation:bob 1s ease-in-out infinite}
+    @keyframes bob{50%{transform:translateY(3px)}}
+    .spk{animation:twinkle 2s ease-in-out infinite}
+    @keyframes twinkle{0%,100%{opacity:.2;transform:scale(.5)}50%{opacity:1;transform:scale(1)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs><clipPath id="reveal"><rect x="0" y="0" width="600" height="124">
+    <animate attributeName="width" from="0" to="600" dur="1.8s" begin="0.4s" fill="freeze" calcMode="discrete"
+      values="0;60;110;160;210;260;310;360;410;460;510;600" keyTimes="0;.09;.18;.27;.36;.45;.54;.63;.72;.81;.9;1"/>
+  </rect></clipPath></defs>
+  <rect x="2" y="2" width="596" height="120" rx="12" fill="#0B0E14" fill-opacity=".94" stroke="#F5B700" stroke-width="2"/>
+  <rect x="9" y="9" width="582" height="106" rx="8" fill="none" stroke="#F5B700" stroke-opacity=".35"/>
+  <text x="30" y="38" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-style="italic" font-weight="600" fill="#FFC94A">♪ da-da-da-DAAA!</text>
+  <g clip-path="url(#reveal)">
+    <text x="30" y="70" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#E6EDF3">Você obteve a <tspan fill="#F5B700">Insígnia da Nuvem</tspan>!</text>
+    <text x="30" y="97" font-family="'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#9CA3AF">AWS Certified Cloud Practitioner · CLF-C02</text>
+  </g>
+  <path class="spk" style="animation-delay:0s;transform-origin:548px 30px" d="M548,21 L549.98,28.02 L557,30 L549.98,31.98 L548,39 L546.02,31.98 L539,30 L546.02,28.02 Z" fill="#FFC94A"/><path class="spk" style="animation-delay:0.7s;transform-origin:572px 52px" d="M572,47 L573.1,50.9 L577,52 L573.1,53.1 L572,57 L570.9,53.1 L567,52 L570.9,50.9 Z" fill="#F5B700"/><path class="spk" style="animation-delay:1.3s;transform-origin:528px 56px" d="M528,52 L528.88,55.12 L532,56 L528.88,56.88 L528,60 L527.12,56.88 L524,56 L527.12,55.12 Z" fill="#E6EDF3"/>
+  <path class="next" d="M560,94 l12,0 l-6,8 z" fill="#F5B700"/>
+</svg>

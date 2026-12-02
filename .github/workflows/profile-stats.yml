@@ -40,24 +40,6 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate top languages card (dark)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&bg_color=00000000&langs_count=8&custom_title=Composi%C3%A7%C3%A3o%20do%20combust%C3%ADvel&title_color=F5B700&text_color=E6EDF3
-          path: profile/top-langs-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate top languages card (light)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&bg_color=00000000&langs_count=8&custom_title=Composi%C3%A7%C3%A3o%20do%20combust%C3%ADvel&title_color=E23D28&text_color=111827
-          path: profile/top-langs-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
       - name: Commit refreshed cards
         run: |
           git add profile/*.svg
